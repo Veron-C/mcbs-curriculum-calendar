@@ -1,0 +1,2964 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCBS Level 1 Curriculum Calendar &amp; Transformation Track (Jan - Jun 2027)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Regal Sanctuary Light Theme (default for planning clarity) */
+      --bg: #FAF8F3;
+      --bg-subtle: #F2EDE2;
+      --surface: #FFFFFF;
+      --surface-hover: #FCFBF8;
+      --border: #E5DEC9;
+      --border-strong: #CFC4A8;
+      --text: #16182B;
+      --text-muted: #585B70;
+      --text-soft: #85889C;
+
+      --navy: #0B1742;
+      --gold: #C8841A;
+      --gold-soft: #FBF1DF;
+      --gold-border: #EAC98E;
+
+      /* Dimensions */
+      --spirit-fg: #5B21B6;
+      --spirit-bg: #F3EEFF;
+      --spirit-border: #D8C7FF;
+
+      --business-fg: #A15C07;
+      --business-bg: #FEF6E4;
+      --business-border: #F3D497;
+
+      --cohort-fg: #0F6A62;
+      --cohort-bg: #EBF9F6;
+      --cohort-border: #A8E0D6;
+
+      /* 4 Transformation Pillars */
+      --p-thinking: #2563EB;
+      --p-action: #D97706;
+      --p-spiritual: #7C3AED;
+      --p-systems: #0D9488;
+
+      --shadow-sm: 0 1px 2px rgba(11, 23, 66, 0.05);
+      --shadow-md: 0 8px 24px rgba(11, 23, 66, 0.08);
+      --shadow-lg: 0 20px 50px rgba(11, 23, 66, 0.16);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    [data-theme="dark"] {
+      /* Midnight Revelation Dark Theme */
+      --bg: #0B0017;
+      --bg-subtle: #140529;
+      --surface: #1A0A33;
+      --surface-hover: #230F42;
+      --border: #331B59;
+      --border-strong: #4D2B82;
+      --text: #F2E9DF;
+      --text-muted: #BFB4CC;
+      --text-soft: #887A9B;
+
+      --navy: #F2E9DF;
+      --gold: #ED9613;
+      --gold-soft: rgba(237, 150, 19, 0.14);
+      --gold-border: rgba(237, 150, 19, 0.4);
+
+      --spirit-fg: #D4B8FF;
+      --spirit-bg: rgba(139, 92, 246, 0.18);
+      --spirit-border: rgba(167, 139, 250, 0.36);
+
+      --business-fg: #FBD07E;
+      --business-bg: rgba(237, 150, 19, 0.16);
+      --business-border: rgba(237, 150, 19, 0.36);
+
+      --cohort-fg: #7CE8D9;
+      --cohort-bg: rgba(20, 184, 166, 0.16);
+      --cohort-border: rgba(94, 234, 212, 0.34);
+
+      --p-thinking: #60A5FA;
+      --p-action: #FBBF24;
+      --p-spiritual: #C084FC;
+      --p-systems: #2DD4BF;
+
+      --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', 'Century Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .crest {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1E0848 0%, #0B0017 100%);
+      border: 1px solid var(--gold-border);
+      color: #F2E9DF;
+      display: grid;
+      place-items: center;
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .crest span {
+      color: #ED9613;
+      display: block;
+      font-size: 10px;
+      margin-top: 2px;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+    }
+
+    .brand-text p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: #B87512;
+      border-color: #B87512;
+      color: #FFFFFF;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: transparent;
+      box-shadow: none;
+    }
+
+    .btn-ghost:hover {
+      background: var(--bg-subtle);
+      border-color: transparent;
+      transform: none;
+    }
+
+    .btn-sm {
+      padding: 4px 8px;
+      font-size: 11.5px;
+      border-radius: 6px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 2px;
+    }
+
+    .segmented button {
+      border: none;
+      background: transparent;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 7px;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .segmented button.active {
+      background: var(--surface);
+      color: var(--navy);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 18px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Journey Strip (Who Comes In -> Who Goes Out) */
+    .journey-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .journey-header-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .journey-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .journey-grid {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr auto 1.25fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .journey-strip.collapsed .journey-grid {
+      display: none;
+    }
+
+    .journey-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .journey-box h3 {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+    }
+
+    .journey-list {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .journey-arrow {
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .exit-pillars {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .exit-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 10px;
+      font-size: 12px;
+    }
+
+    .exit-pill strong {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      margin-bottom: 2px;
+    }
+
+    .exit-pill span {
+      color: var(--text-muted);
+      font-size: 11.5px;
+      display: block;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Progressive Learning Track Graph Card */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .card-head h2 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .card-head p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .legend-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+
+    .legend-chip.off {
+      opacity: 0.42;
+      text-decoration: line-through;
+    }
+
+    .graph-wrap {
+      position: relative;
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .graph-svg {
+      display: block;
+      width: 100%;
+      min-width: 780px;
+      height: auto;
+    }
+
+    .graph-tooltip {
+      position: fixed;
+      z-index: 60;
+      pointer-events: none;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow-lg);
+      max-width: 290px;
+      font-size: 12px;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.12s ease, transform 0.12s ease;
+    }
+
+    .graph-tooltip.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .graph-tooltip .tt-date {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .graph-tooltip .tt-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--navy);
+      margin: 2px 0 6px;
+    }
+
+    .graph-tooltip .tt-bars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .phase-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .phase-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .phase-card .ph-num {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .phase-card .ph-name {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 2px 0;
+    }
+
+    .phase-card .ph-outcome {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* Filter & Control Bar for Calendar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-right: 4px;
+    }
+
+    .chip {
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .chip.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--bg);
+    }
+
+    [data-theme="dark"] .chip.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #0B0017;
+    }
+
+    /* Calendar + Holding Tray Layout */
+    .calendar-layout {
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .months-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      align-items: start;
+    }
+
+    .month-col {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .month-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .month-header h3 {
+      margin: 0;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--navy);
+    }
+
+    .month-header span {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-soft);
+    }
+
+    .thursday-slot {
+      border: 1px dashed var(--border-strong);
+      border-radius: 10px;
+      padding: 8px;
+      background: color-mix(in srgb, var(--surface) 55%, transparent);
+      min-height: 76px;
+      transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .thursday-slot.has-courses {
+      border-style: solid;
+      border-color: var(--border);
+      background: var(--surface);
+    }
+
+    .thursday-slot.drag-over {
+      border: 2px dashed var(--gold);
+      background: var(--gold-soft);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 18%, transparent);
+    }
+
+    .thursday-slot.highlight-pulse {
+      box-shadow: 0 0 0 2px var(--gold);
+      border-color: var(--gold);
+    }
+
+    .slot-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--text-soft);
+      font-weight: 600;
+    }
+
+    .slot-date {
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .slot-empty-hint {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      font-size: 11.5px;
+      color: var(--text-soft);
+      text-align: center;
+      padding: 6px 4px;
+    }
+
+    /* Course Block Card */
+    .course-block {
+      position: relative;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      background: var(--surface);
+      padding: 8px 9px;
+      cursor: grab;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.15s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .course-block:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .course-block:active {
+      cursor: grabbing;
+    }
+
+    .course-block.dragging {
+      opacity: 0.4;
+      transform: scale(0.98);
+    }
+
+    .course-block.dimmed {
+      opacity: 0.25;
+      filter: grayscale(0.4);
+    }
+
+    .course-block.selected {
+      box-shadow: 0 0 0 2px var(--gold), var(--shadow-md);
+    }
+
+    .course-block[data-dim="spirit"] {
+      border-left-color: var(--spirit-fg);
+      background: linear-gradient(180deg, var(--spirit-bg) 0%, var(--surface) 42%);
+    }
+
+    .course-block[data-dim="business"] {
+      border-left-color: var(--business-fg);
+      background: linear-gradient(180deg, var(--business-bg) 0%, var(--surface) 42%);
+    }
+
+    .course-block[data-dim="cohort"] {
+      border-left-color: var(--cohort-fg);
+      background: linear-gradient(180deg, var(--cohort-bg) 0%, var(--surface) 42%);
+    }
+
+    .cb-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .dim-badge {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 6px;
+      border-radius: 999px;
+    }
+
+    .dim-badge.spirit {
+      color: var(--spirit-fg);
+      background: var(--spirit-bg);
+      border: 1px solid var(--spirit-border);
+    }
+
+    .dim-badge.business {
+      color: var(--business-fg);
+      background: var(--business-bg);
+      border: 1px solid var(--business-border);
+    }
+
+    .dim-badge.cohort {
+      color: var(--cohort-fg);
+      background: var(--cohort-bg);
+      border: 1px solid var(--cohort-border);
+    }
+
+    .cb-controls {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      opacity: 0.62;
+      transition: opacity 0.14s ease;
+    }
+
+    [data-theme="dark"] .mini-btn {
+      color: #D6CBE6;
+    }
+
+    .course-block:hover .cb-controls,
+    .course-block.selected .cb-controls {
+      opacity: 1;
+    }
+
+    .mini-btn {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11px;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .mini-btn:hover {
+      background: var(--bg-subtle);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .cb-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+      margin: 0 0 3px;
+    }
+
+    .cb-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.35;
+      margin: 0 0 7px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .cb-pillars {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .p-tag {
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 1.5px 5px;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      letter-spacing: 0.02em;
+    }
+
+    .p-tag.on.thinking { color: var(--p-thinking); background: color-mix(in srgb, var(--p-thinking) 12%, transparent); border-color: color-mix(in srgb, var(--p-thinking) 28%, transparent); }
+    .p-tag.on.action { color: var(--p-action); background: color-mix(in srgb, var(--p-action) 12%, transparent); border-color: color-mix(in srgb, var(--p-action) 28%, transparent); }
+    .p-tag.on.spiritual { color: var(--p-spiritual); background: color-mix(in srgb, var(--p-spiritual) 12%, transparent); border-color: color-mix(in srgb, var(--p-spiritual) 28%, transparent); }
+    .p-tag.on.systems { color: var(--p-systems); background: color-mix(in srgb, var(--p-systems) 12%, transparent); border-color: color-mix(in srgb, var(--p-systems) 28%, transparent); }
+
+    .p-tag.na {
+      color: var(--text-soft);
+      opacity: 0.35;
+      background: transparent;
+      border-color: var(--border);
+    }
+
+    /* Holding Tray */
+    .tray {
+      position: sticky;
+      top: 76px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 260px;
+    }
+
+    .tray.drag-over {
+      border: 2px dashed var(--gold);
+      background: var(--gold-soft);
+    }
+
+    .tray-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tray-head h3 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .tray-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 120px;
+    }
+
+    .tray-empty {
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      padding: 20px 12px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .tray-tip {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      line-height: 1.45;
+    }
+
+    .tray-tip strong {
+      color: var(--navy);
+    }
+
+    /* Slide-Over Transformation Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 0, 23, 0.42);
+      z-index: 45;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      width: min(500px, 94vw);
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      z-index: 50;
+      transform: translateX(102%);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drawer-head h2 {
+      margin: 6px 0 4px;
+      font-size: 18px;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .drawer-meta-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-soft);
+      margin-bottom: 4px;
+    }
+
+    .select-input, .text-input, .textarea-input {
+      width: 100%;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      background: var(--surface);
+      padding: 7px 9px;
+      font-size: 12.5px;
+      color: var(--text);
+    }
+
+    .textarea-input {
+      resize: vertical;
+      min-height: 68px;
+      line-height: 1.45;
+    }
+
+    .summary-box {
+      font-size: 13px;
+      color: var(--text-muted);
+      background: var(--bg);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 10px 12px;
+    }
+
+    .transform-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border-top: 3px solid var(--border);
+    }
+
+    .transform-card.thinking { border-top-color: var(--p-thinking); }
+    .transform-card.action { border-top-color: var(--p-action); }
+    .transform-card.spiritual { border-top-color: var(--p-spiritual); }
+    .transform-card.systems { border-top-color: var(--p-systems); }
+
+    .transform-card.na-card {
+      opacity: 0.62;
+      background: var(--bg);
+      border-style: dashed;
+    }
+
+    .tc-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .tc-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .tc-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+    }
+
+    .tc-text {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .drawer-foot {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--bg);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: var(--bg);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 70;
+    }
+
+    [data-theme="dark"] .toast {
+      background: var(--gold);
+      color: #0B0017;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Responsive */
+    @media (max-width: 1180px) {
+      .months-grid { grid-template-columns: repeat(2, 1fr); }
+      .phase-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 920px) {
+      .calendar-layout { grid-template-columns: 1fr; }
+      .tray { position: static; }
+      .journey-grid { grid-template-columns: 1fr; }
+      .journey-arrow { transform: rotate(90deg); }
+    }
+
+    @media (max-width: 640px) {
+      .months-grid { grid-template-columns: 1fr; }
+      .exit-pillars { grid-template-columns: 1fr; }
+      .phase-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="crest" aria-hidden="true">MC<span>BS</span></div>
+        <div class="brand-text">
+          <h1>MCBS Level 1 Curriculum Calendar &amp; Transformation Track</h1>
+          <p>Jan 21 to Jun 24, 2027 &middot; 23 Thursdays (7:45 PM WAT, 80 mins) &middot; Drag blocks to reorder</p>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <div class="segmented" role="tablist" aria-label="Workspace view">
+          <button type="button" class="active" data-view="both">Split View</button>
+          <button type="button" data-view="calendar">Calendar</button>
+          <button type="button" data-view="graph">Track Graph</button>
+        </div>
+
+        <button type="button" class="btn btn-primary" id="btnAddCourse">+ Add Course</button>
+        <button type="button" class="btn" id="btnExport" title="Download schedule JSON">Export</button>
+        <button type="button" class="btn" id="btnImport" title="Load schedule JSON">Import</button>
+        <input type="file" id="importInput" accept="application/json" class="hidden" />
+        <button type="button" class="btn" id="btnReset" title="Restore default schedule">Reset</button>
+        <button type="button" class="btn" id="btnTheme" title="Switch Light / Dark mode">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Student Transformation Brief: Who Comes In -> Who Goes Out -->
+    <section class="journey-strip" id="journeyStrip">
+      <div class="journey-header" id="journeyToggle">
+        <div class="journey-header-left">
+          <span class="eyebrow">Program Arc</span>
+          <span class="journey-title">Who Comes In &rarr; Who Goes Out (4 Transformation Areas)</span>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="journeyToggleLabel">Hide Brief</button>
+      </div>
+      <div class="journey-grid">
+        <div class="journey-box">
+          <h3>Who Comes In</h3>
+          <ul class="journey-list">
+            <li>Confused or unclear about direction: needing tools to hear God and act in strength and courage on His instruction.</li>
+            <li>Running a business, unsure if they are on the right course, even afraid, yet sensing God's call.</li>
+            <li>Toyed with the idea of business, but have not really started or built real structure yet.</li>
+          </ul>
+        </div>
+        <div class="journey-arrow" aria-hidden="true">&rarr;</div>
+        <div class="journey-box">
+          <h3>Who Goes Out (Across 23 Thursdays)</h3>
+          <div class="exit-pillars">
+            <div class="exit-pill">
+              <strong><span class="dot" style="background:var(--p-thinking)"></span>1. Thinking</strong>
+              <span>Clear Kingdom mental models, discernment of seasons, and sound commercial judgment.</span>
+            </div>
+            <div class="exit-pill">
+              <strong><span class="dot" style="background:var(--p-action)"></span>2. Actions &amp; Habits</strong>
+              <span>Disciplined weekly execution, experimentation, selling with integrity, and daily stewardship.</span>
+            </div>
+            <div class="exit-pill">
+              <strong><span class="dot" style="background:var(--p-spiritual)"></span>3. Spiritual Paradigm</strong>
+              <span>A growing spirit man: hearing the Spirit, studying Scripture as strategy, and standing in faith.</span>
+            </div>
+            <div class="exit-pill">
+              <strong><span class="dot" style="background:var(--p-systems)"></span>4. Systems &amp; Structures</strong>
+              <span>Durable enterprise bones: budgeting, financial separation, written plans, legal protection, and peer cohorts.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progressive Learning Track Graph -->
+    <section class="card" id="graphSection">
+      <div class="card-head">
+        <div>
+          <h2>Progressive Transformation Track</h2>
+          <p>Updates live as you move blocks on the calendar. Click any week node to inspect its transformation.</p>
+        </div>
+        <div class="legend-row" id="graphLegend">
+          <button type="button" class="legend-chip" data-pillar="thinking">
+            <span class="dot" style="background:var(--p-thinking)"></span>Thinking
+          </button>
+          <button type="button" class="legend-chip" data-pillar="action">
+            <span class="dot" style="background:var(--p-action)"></span>Actions &amp; Habits
+          </button>
+          <button type="button" class="legend-chip" data-pillar="spiritual">
+            <span class="dot" style="background:var(--p-spiritual)"></span>Spiritual Paradigm
+          </button>
+          <button type="button" class="legend-chip" data-pillar="systems">
+            <span class="dot" style="background:var(--p-systems)"></span>Systems &amp; Structures
+          </button>
+        </div>
+      </div>
+
+      <div class="graph-wrap">
+        <svg id="trackSvg" class="graph-svg" viewBox="0 0 1180 285" role="img" aria-label="Progressive student transformation graph across 23 Thursdays"></svg>
+      </div>
+
+      <div class="phase-strip" id="phaseStrip">
+        <div class="phase-card">
+          <div class="ph-num">Phase 1 &middot; Jan 21 - Feb 11</div>
+          <div class="ph-name">Foundation &amp; Alignment</div>
+          <div class="ph-outcome">Moves students from confusion to Kingdom identity, Secret Place discipline, and reading seasons.</div>
+        </div>
+        <div class="phase-card">
+          <div class="ph-num">Phase 2 &middot; Feb 18 - Mar 18</div>
+          <div class="ph-name">Revelation &amp; Discovery</div>
+          <div class="ph-outcome">Equips students to hear God, read Scripture as blueprint, validate gifts, and join 7 industry cohorts.</div>
+        </div>
+        <div class="phase-card">
+          <div class="ph-num">Phase 3 &middot; Mar 25 - Apr 29</div>
+          <div class="ph-name">Blueprints &amp; Traction</div>
+          <div class="ph-outcome">Grounds provision in Bible case studies, establishes right stage structures, branding, marketing, and AI leverage.</div>
+        </div>
+        <div class="phase-card">
+          <div class="ph-num">Phase 4 &middot; May 06 - Jun 03</div>
+          <div class="ph-name">Revenue &amp; Order</div>
+          <div class="ph-outcome">Builds real sales skills, financial faith, personal/business money separation, time discipline, and written plans.</div>
+        </div>
+        <div class="phase-card">
+          <div class="ph-num">Phase 5 &middot; Jun 10 - Jun 24</div>
+          <div class="ph-name">Governance &amp; Scale</div>
+          <div class="ph-outcome">Protects the enterprise legally, matures people leadership, and commissions students through cohort accountability.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Thursday Calendar -->
+    <section class="card" id="calendarSection">
+      <div class="toolbar">
+        <div class="filter-group" id="dimFilters">
+          <span class="filter-label">Track:</span>
+          <button type="button" class="chip active" data-filter-dim="all">All (<span id="countAll">0</span>)</button>
+          <button type="button" class="chip" data-filter-dim="spirit">Spirit (<span id="countSpirit">0</span>)</button>
+          <button type="button" class="chip" data-filter-dim="business">Business (<span id="countBusiness">0</span>)</button>
+          <button type="button" class="chip" data-filter-dim="cohort">Synthesis &amp; Cohorts (<span id="countCohort">0</span>)</button>
+        </div>
+
+        <div class="filter-group" id="pillarFilters">
+          <span class="filter-label">Focus Pillar:</span>
+          <button type="button" class="chip active" data-filter-pillar="all">Any</button>
+          <button type="button" class="chip" data-filter-pillar="thinking">Thinking</button>
+          <button type="button" class="chip" data-filter-pillar="action">Actions</button>
+          <button type="button" class="chip" data-filter-pillar="spiritual">Spiritual</button>
+          <button type="button" class="chip" data-filter-pillar="systems">Systems</button>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Drop Mode:</span>
+          <div class="segmented" id="dropModeToggle">
+            <button type="button" class="active" data-drop-mode="swap" title="Dropping onto an occupied Thursday swaps the two blocks">Swap</button>
+            <button type="button" data-drop-mode="stack" title="Dropping onto an occupied Thursday stacks both courses on that day">Stack</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="calendar-layout">
+        <div class="months-grid" id="monthsGrid"></div>
+
+        <aside class="tray" id="holdingTray" data-slot-id="tray">
+          <div class="tray-head">
+            <h3>Holding Tray</h3>
+            <span class="tc-badge" id="trayCount">0 parked</span>
+          </div>
+          <div class="tray-list" id="trayList"></div>
+          <div class="tray-tip">
+            <strong>Quick Tips:</strong><br />
+            &bull; Drag any block onto another Thursday to <strong>swap</strong> (or switch Drop Mode to <strong>Stack</strong> for double sessions).<br />
+            &bull; Click a block to inspect or edit its <strong>4 transformation pillars</strong>.<br />
+            &bull; Use <strong>&larr; / &rarr;</strong> arrows on any card to nudge it a week earlier or later.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Tooltip for Graph -->
+  <div class="graph-tooltip" id="graphTooltip"></div>
+
+  <!-- Slide-Over Course Inspector & Editor -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="courseDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;" id="drawerBadges"></div>
+        <h2 id="drawerTitle">Course Title</h2>
+      </div>
+      <button type="button" class="btn btn-ghost btn-sm" id="btnCloseDrawer" aria-label="Close panel">Close &times;</button>
+    </div>
+
+    <div class="drawer-body" id="drawerBody"></div>
+
+    <div class="drawer-foot">
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-sm" id="btnEditToggle">Edit Course</button>
+        <button type="button" class="btn btn-sm hidden" id="btnSaveCourse" style="background:var(--gold);border-color:var(--gold);color:#fff;">Save Changes</button>
+        <button type="button" class="btn btn-sm hidden" id="btnCancelEdit">Cancel</button>
+      </div>
+      <button type="button" class="btn btn-ghost btn-sm" id="btnDeleteCourse" style="color:#B91C1C;">Delete</button>
+    </div>
+  </aside>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'mcbs_level1_calendar_2027_v1';
+
+      // Exact 23 Thursdays from the 3rd Thursday in January 2027 to mid-year 2027
+      const THURSDAYS = [
+        { id: '2027-01-21', week: 1,  month: 'January 2027',  short: 'Jan 21', monthKey: '2027-01' },
+        { id: '2027-01-28', week: 2,  month: 'January 2027',  short: 'Jan 28', monthKey: '2027-01' },
+        { id: '2027-02-04', week: 3,  month: 'February 2027', short: 'Feb 04', monthKey: '2027-02' },
+        { id: '2027-02-11', week: 4,  month: 'February 2027', short: 'Feb 11', monthKey: '2027-02' },
+        { id: '2027-02-18', week: 5,  month: 'February 2027', short: 'Feb 18', monthKey: '2027-02' },
+        { id: '2027-02-25', week: 6,  month: 'February 2027', short: 'Feb 25', monthKey: '2027-02' },
+        { id: '2027-03-04', week: 7,  month: 'March 2027',    short: 'Mar 04', monthKey: '2027-03' },
+        { id: '2027-03-11', week: 8,  month: 'March 2027',    short: 'Mar 11', monthKey: '2027-03' },
+        { id: '2027-03-18', week: 9,  month: 'March 2027',    short: 'Mar 18', monthKey: '2027-03' },
+        { id: '2027-03-25', week: 10, month: 'March 2027',    short: 'Mar 25', monthKey: '2027-03' },
+        { id: '2027-04-01', week: 11, month: 'April 2027',    short: 'Apr 01', monthKey: '2027-04' },
+        { id: '2027-04-08', week: 12, month: 'April 2027',    short: 'Apr 08', monthKey: '2027-04' },
+        { id: '2027-04-15', week: 13, month: 'April 2027',    short: 'Apr 15', monthKey: '2027-04' },
+        { id: '2027-04-22', week: 14, month: 'April 2027',    short: 'Apr 22', monthKey: '2027-04' },
+        { id: '2027-04-29', week: 15, month: 'April 2027',    short: 'Apr 29', monthKey: '2027-04' },
+        { id: '2027-05-06', week: 16, month: 'May 2027',      short: 'May 06', monthKey: '2027-05' },
+        { id: '2027-05-13', week: 17, month: 'May 2027',      short: 'May 13', monthKey: '2027-05' },
+        { id: '2027-05-20', week: 18, month: 'May 2027',      short: 'May 20', monthKey: '2027-05' },
+        { id: '2027-05-27', week: 19, month: 'May 2027',      short: 'May 27', monthKey: '2027-05' },
+        { id: '2027-06-03', week: 20, month: 'June 2027',     short: 'Jun 03', monthKey: '2027-06' },
+        { id: '2027-06-10', week: 21, month: 'June 2027',     short: 'Jun 10', monthKey: '2027-06' },
+        { id: '2027-06-17', week: 22, month: 'June 2027',     short: 'Jun 17', monthKey: '2027-06' },
+        { id: '2027-06-24', week: 23, month: 'June 2027',     short: 'Jun 24', monthKey: '2027-06' }
+      ];
+
+      const MONTHS = [
+        { key: '2027-01', label: 'January 2027' },
+        { key: '2027-02', label: 'February 2027' },
+        { key: '2027-03', label: 'March 2027' },
+        { key: '2027-04', label: 'April 2027' },
+        { key: '2027-05', label: 'May 2027' },
+        { key: '2027-06', label: 'June 2027' }
+      ];
+
+      const DIM_LABELS = {
+        spirit: 'Spirit Dimension',
+        business: 'Business Dimension',
+        cohort: 'Synthesis & Cohorts'
+      };
+
+      // Default 22 curriculum blocks mapped across the 23 Thursdays (Apr 15 left open as a Mid-Program Flex/Buffer Thursday)
+      const DEFAULT_COURSES = [
+        {
+          id: 'c-orientation',
+          slot: '2027-01-21',
+          dimension: 'cohort',
+          title: 'Spirit & Physical Interplay + Levels of Operation',
+          subtitle: "Elijah's dried brook, discerning seasons, and how God works across both realms.",
+          summary: "Opens the cohort by showing how natural circumstances and spiritual instruction work together. Uses Elijah's dried brook (where God did not force a miracle to keep a finished season alive, but called Elijah to move) alongside Levels of Operation.",
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Stop separating spiritual life from economic reality. Recognize that natural shifts (like a dried brook) can be God signaling a transition rather than an attack to fight.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Audit your current season honestly: write down where you stand today (confused, fearful builder, or aspiring starter) and identify your current level of operation.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 3,
+              text: 'Move from waiting passively for rescue miracles to cooperating with the Spirit in discerning times and seasons.'
+            },
+            systems: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            }
+          }
+        },
+        {
+          id: 'c-calling',
+          slot: '2027-01-28',
+          dimension: 'spirit',
+          title: 'The Calling of a Kingdom Businessman',
+          subtitle: 'Purpose, courage, and stepping out of confusion into assignment.',
+          summary: 'Addresses every student who enters unsure of their direction or hesitant to move. Establishes that business is a sacred Kingdom assignment, and once God calls you, His purpose will not lack His provision.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Shift from seeing business as a secular fallback to viewing marketplace building as a specific, valid divine calling.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Draft a clear personal calling statement and name one area of fear or hesitation you will confront with courage this cohort.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 3,
+              text: 'Anchor identity in Christ as a Kingdom steward and treasurer rather than seeking validation from titles or comparison.'
+            },
+            systems: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            }
+          }
+        },
+        {
+          id: 'c-secret-place',
+          slot: '2027-02-04',
+          dimension: 'spirit',
+          title: 'The Secret Place',
+          subtitle: 'Building the altar before the enterprise and drawing hidden wisdom.',
+          summary: 'Establishes the Secret Place as the true boardroom of the Christian entrepreneur. Teaches how quiet communion with God produces direction, stability through wilderness seasons, and fresh wisdom.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'Understand that strategy without intimacy leads to burnout, while prayer is meant to sharpen, not replace, disciplined work.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Establish a fixed, non-negotiable daily Secret Place appointment with a notebook to record impressions, questions, and instructions.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 4,
+              text: 'Deepen personal sensitivity to the presence of God so your spirit man becomes anchored before external pressures hit.'
+            },
+            systems: {
+              applicable: true,
+              weight: 1,
+              text: 'Maintain a dedicated Spiritual & Strategic Decision Journal to track prayers, scriptures, and commercial decisions over time.'
+            }
+          }
+        },
+        {
+          id: 'c-kingdom-perspective',
+          slot: '2027-02-11',
+          dimension: 'spirit',
+          title: 'Kingdom Perspective',
+          subtitle: 'Operating in Babylon without becoming Babylonian.',
+          summary: 'Reframes wealth, competition, integrity, and marketplace ambition through the lens of God\'s Kingdom agenda. Guards students from copying worldly shortcuts under economic pressure.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Replace scarcity, hustle culture, and compromise with a Kingdom lens: God\'s will never goes against God\'s way.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Identify and eliminate one compromised practice, unethical shortcut, or self-centered motive in how you work or trade.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 3,
+              text: 'Align heart posture with God\'s eternal reward system so profit serves people and Kingdom purpose rather than ego.'
+            },
+            systems: {
+              applicable: true,
+              weight: 1,
+              text: 'Define a written Kingdom Ethics & Values Charter that governs how your enterprise treats customers, partners, and money.'
+            }
+          }
+        },
+        {
+          id: 'c-led-by-spirit',
+          slot: '2027-02-18',
+          dimension: 'spirit',
+          title: 'How to Be Led by the Spirit of God',
+          subtitle: 'Practical tools to hear God clearly and act in strength and courage.',
+          summary: 'Equips students directly for the MCBS promise: we do not tell you what business to do, we give you the tools to hear from God yourself and act decisively on His instruction.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Move past paralysis and second-guessing by learning how the Spirit confirms direction through witness, Word, peace, and counsel.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Practice testing one real business or career decision through prayer, Scripture, wise counsel, and a concrete step of obedience.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 4,
+              text: 'Grow spiritual discernment to distinguish divine leading from fear, hype, or impulsive ambition.'
+            },
+            systems: {
+              applicable: true,
+              weight: 1,
+              text: 'Adopt a repeatable Decision-Discernment Checklist combining Secret Place conviction with market reality before major commitments.'
+            }
+          }
+        },
+        {
+          id: 'c-jesus-paradigm',
+          slot: '2027-02-25',
+          dimension: 'spirit',
+          title: 'Jesus Paradigm & How to Study the Bible',
+          subtitle: 'Reading Scripture as a living book of business and life strategy.',
+          summary: 'Teaches students how to study the Bible systematically using the Jesus Paradigm, moving Scripture from inspirational quotes to practical blueprints for decision-making and problem-solving.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'See the Bible as an active manual of wisdom principles for enterprise rather than a devotional book disconnected from work.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Apply the MCBS Bible study method weekly to extract actionable principles for a current work or business bottleneck.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 4,
+              text: 'Build independent spiritual stamina: able to feed yourself from the Word and hear God speak directly through Scripture.'
+            },
+            systems: {
+              applicable: true,
+              weight: 1,
+              text: 'Set up a structured weekly Scripture-to-Strategy study notebook organized by business themes.'
+            }
+          }
+        },
+        {
+          id: 'c-opportunities',
+          slot: '2027-03-04',
+          dimension: 'business',
+          title: 'Opportunities for 21st Century Businessmen',
+          subtitle: 'The Entrepreneurial Mindset: spotting local and modern market gaps.',
+          summary: 'Trains students to look at their local context, culture, and 21st-century shifts with entrepreneurial eyes. Breaks passivity and builds problem-solving initiative.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Shift from complaining about economic challenges to seeing unmet local needs as raw material for value creation.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Document 10 real pain points observed in your local environment or industry and interview at least 3 potential customers.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 1,
+              text: 'Connect entrepreneurial alertness with Isaiah 45:3 faith: trusting God to highlight hidden opportunities in plain sight.'
+            },
+            systems: {
+              applicable: true,
+              weight: 2,
+              text: 'Create an Opportunity Evaluation Matrix scoring ideas on local demand, feasibility, capital needs, and personal alignment.'
+            }
+          }
+        },
+        {
+          id: 'c-gifts-to-product',
+          slot: '2027-03-11',
+          dimension: 'business',
+          title: 'Gifts, Strengths & Skills to Product/Service',
+          subtitle: 'Business 101, Proof, Exposure & Experimentation.',
+          summary: 'Bridges personal endowment to a real market offer. Covers turning gifts, strengths, and skills into a defined product or service, running small low-risk experiments, gathering proof, and building exposure.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Move from perfectionism and over-planning to testing small, gathering real customer proof, and learning through experimentation.'
+            },
+            action: {
+              applicable: true,
+              weight: 4,
+              text: 'Package one clear minimum viable product or service offer and run a real-world test to earn your first feedback or proof.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 1,
+              text: 'Honor God-given gifts and strengths as stewardship capital meant to serve neighbors rather than sit buried.'
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Build a 1-page Offer & Experimentation Sheet (gift/skill -> problem solved -> offer -> proof metric).'
+            }
+          }
+        },
+        {
+          id: 'c-industry-cohorts',
+          slot: '2027-03-18',
+          dimension: 'cohort',
+          title: 'Industry Cohorts Launch (7 Industries)',
+          subtitle: 'Peer circles across 7 industries for shared experience and accountability.',
+          summary: 'Gathers students across 7 industry groups: established operators, rising builders, employees in the sector, and interested newcomers. Creates structured peer learning and mutual accountability for the rest of the program.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'Break out of isolation and guesswork by learning directly from people already operating, rising, or working in your exact sector.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Commit to active bi-weekly cohort discussions: share real wins, surface bottlenecks, and report on weekly assignments.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 1,
+              text: 'Walk in Proverbs 11:14 wisdom: recognizing that godly community and counsel protect vision from blind spots.'
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Establish an active 7-Industry Accountability Structure with clear peer check-in cadence and shared sector insights.'
+            }
+          }
+        },
+        {
+          id: 'c-financial-stories',
+          slot: '2027-03-25',
+          dimension: 'spirit',
+          title: 'Financial & Provisional Stories in the Bible',
+          subtitle: 'Biblical blueprints of budgeting, trade credit, wisdom strategies, and provision.',
+          summary: 'Deep dive into financial and provisional accounts across Scripture (Noah\'s ark compartments, Joseph\'s storage strategy, the widow\'s oil, Elijah, and Habakkuk) as repeatable commercial and spiritual wisdom patterns.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Realize God\'s provision usually flows through wisdom strategies, existing assets, and structured preparation, not magic.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Audit "what is already in your house" (relationships, skills, trade credit, dormant assets) and design one wisdom strategy around it.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 4,
+              text: 'Build deep scriptural conviction that God actively participates in financial provision and business blueprints.'
+            },
+            systems: {
+              applicable: true,
+              weight: 2,
+              text: 'Map biblical provision patterns (storage, compartments, inventory, stewardship) directly onto your business operations.'
+            }
+          }
+        },
+        {
+          id: 'c-stages-structures',
+          slot: '2027-04-01',
+          dimension: 'business',
+          title: 'Business Stages & Structures',
+          subtitle: 'Babyhood to growth, ploughing back, and building the right bones before scaling.',
+          summary: 'Teaches the distinct seasons of a business (idea, babyhood, stability, growth) and what structure each stage demands. Warns founders not to "suck life out of the baby" by living like a mature CEO too early.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Stop applying big-company habits to a baby business, or running a growing business with informal hustle habits.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Diagnose your enterprise\'s true stage today and commit to ploughing profits back during babyhood.'
+            },
+            spiritual: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            },
+            systems: {
+              applicable: true,
+              weight: 4,
+              text: 'Design a stage-appropriate organizational and reinvestment structure with clear roles, boundaries, and growth gates.'
+            }
+          }
+        },
+        {
+          id: 'c-pmf-branding',
+          slot: '2027-04-08',
+          dimension: 'business',
+          title: 'Product-Market Fit, Branding & Brand Strategy',
+          subtitle: 'Positioning, publicity, pricing foundations, and local market relevance.',
+          summary: 'Clarifies how to align your product with real local demand, position clearly so the right buyer recognizes you, build trustworthy brand perception, and set pricing anchored in value and proof.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Understand that branding is not just a logo: it is clear positioning, consistent promise, and proven relevance to a defined market.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Refine your core value proposition, test your pricing tier with real prospects, and publish clear positioning across your channels.'
+            },
+            spiritual: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Produce a 1-Page Brand & Positioning Blueprint (target buyer, promise, proof points, publicity channels, and pricing logic).'
+            }
+          }
+        },
+        {
+          id: 'c-marketing',
+          slot: '2027-04-22',
+          dimension: 'business',
+          title: 'Marketing',
+          subtitle: 'Consistent visibility, audience trust, and demand generation in local markets.',
+          summary: 'Turns positioning into repeatable customer attraction. Covers choosing the right channels for your audience, storytelling with proof, and maintaining steady visibility without hype.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'Shift from sporadic posting or hoping good work speaks for itself to treating marketing as service to people who need your solution.'
+            },
+            action: {
+              applicable: true,
+              weight: 4,
+              text: 'Execute a 30-day visibility sprint on your top 1 to 2 customer channels, sharing proof, education, and clear calls to action.'
+            },
+            spiritual: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Build a simple weekly Marketing & Lead-Flow Calendar that tracks content, outreach, inquiries, and conversion sources.'
+            }
+          }
+        },
+        {
+          id: 'c-ai-marketing',
+          slot: '2027-04-29',
+          dimension: 'business',
+          title: 'AI as a Business Marketing Tool',
+          subtitle: 'Practical AI leverage for research, messaging, and campaign speed.',
+          summary: 'Hands-on demonstration of using modern AI tools for customer research, campaign drafting, offer clarity, and productivity while guarding originality, truth, and authentic Kingdom voice.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'See AI as a disciplined force-multiplier for small teams rather than either a threat to fear or a shortcut to generic noise.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Use AI live during the week to draft customer personas, refine messaging, and repurpose one core teaching or offer into multiple formats.'
+            },
+            spiritual: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Set up a reusable AI Prompt & Workflow Toolkit tailored to your brand voice and weekly marketing rhythm.'
+            }
+          }
+        },
+        {
+          id: 'c-sales',
+          slot: '2027-05-06',
+          dimension: 'business',
+          title: 'Sales & Sales Call Demos',
+          subtitle: 'Live sales call practice, handling objections, pricing confidence, and closing.',
+          summary: 'Demystifies selling through live sales call demos. Teaches discovery listening, presenting proof, standing firm on fair pricing, and asking for the sale cleanly without manipulation.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Overcome fear or shame around selling by recognizing honest sales as helping a buyer make a decision that solves their problem.'
+            },
+            action: {
+              applicable: true,
+              weight: 4,
+              text: 'Run real discovery and sales conversations using the live demo script and log objections and follow-ups weekly.'
+            },
+            spiritual: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Implement a lightweight Sales Pipeline & Follow-Up Tracker (lead -> call -> proposal -> close) plus a repeatable call script.'
+            }
+          }
+        },
+        {
+          id: 'c-faith-finances',
+          slot: '2027-05-13',
+          dimension: 'spirit',
+          title: 'Faith for Your Finances',
+          subtitle: 'Standing on God\'s Word through cash-flow pressure and waiting seasons.',
+          summary: 'Equips students to walk in steady biblical faith when revenue is tight, bills press in, or growth feels slow. Balances bold trust in God with responsible financial discipline.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Break panic-driven financial decisions and distinguish true biblical faith from wishful presumption.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Bring specific financial promises and pressures before God in structured prayer while taking disciplined daily stewardship steps.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 4,
+              text: 'Develop resilient financial peace and spiritual authority over anxiety, fear of lack, and pressure to compromise.'
+            },
+            systems: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            }
+          }
+        },
+        {
+          id: 'c-finance-mgmt',
+          slot: '2027-05-20',
+          dimension: 'business',
+          title: 'Personal & Basic Business Finance Management',
+          subtitle: 'Separating self from the business, budgeting ("rooms in the ark"), and cash flow.',
+          summary: 'Builds non-negotiable financial order at both personal and enterprise levels. Covers bookkeeping basics, separating personal drawings from business accounts, expense compartments, and cash-flow visibility.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Understand that revenue is not profit, and mixing personal spending with business cash silently kills healthy ventures.'
+            },
+            action: {
+              applicable: true,
+              weight: 4,
+              text: 'Record every naira/dollar in and out weekly and pay yourself a defined, disciplined amount only when the business can sustain it.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 1,
+              text: 'Practice faithfulness in small financial stewardship (Luke 16:10) as the qualification for greater Kingdom trust.'
+            },
+            systems: {
+              applicable: true,
+              weight: 4,
+              text: 'Set up separate business and personal accounts, a monthly cash-flow sheet, and budgeted expense compartments.'
+            }
+          }
+        },
+        {
+          id: 'c-productivity',
+          slot: '2027-05-27',
+          dimension: 'business',
+          title: 'Productivity, Planning & Time Management',
+          subtitle: 'Execution rhythms, focus protection, and managing energy alongside a workweek.',
+          summary: 'Helps busy professionals and founders turn insight into consistent output. Teaches priority filtering, weekly time-blocking, energy stewardship, and eliminating busywork that stalls growth.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'Replace chronic busyness and reactive firefighting with intentional focus on the few actions that move the needle.'
+            },
+            action: {
+              applicable: true,
+              weight: 4,
+              text: 'Run a weekly Sunday planning review and protect fixed deep-work blocks every week for business building.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 1,
+              text: 'Treat time as a God-entrusted resource to be redeemed wisely (Ephesians 5:16) with healthy rest and Sabbath rhythm.'
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Adopt a simple Weekly Execution System (top 3 weekly priorities, calendar blocks, and Friday review checklist).'
+            }
+          }
+        },
+        {
+          id: 'c-business-plan',
+          slot: '2027-06-03',
+          dimension: 'business',
+          title: 'Business Planning',
+          subtitle: 'Habakkuk 2:2 documentation: translating vision into a clear, executable plan.',
+          summary: 'Pulls together market fit, marketing, sales, finance, and operations into a living business plan. Trains students to write the vision plainly so both they and future partners can run with it.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Move from keeping the business solely in your head to thinking in clear 12-month milestones, unit economics, and assumptions.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Draft and review your concise operational Business Plan and test its numbers with a mentor or industry cohort peer.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 1,
+              text: 'Honor Habakkuk 2:2: writing down divine direction with clarity so stewardship outlives initial inspiration.'
+            },
+            systems: {
+              applicable: true,
+              weight: 4,
+              text: 'Complete a clean, actionable Level 1 Business Plan Document (model, market, 12-month financial projections, and quarterly roadmap).'
+            }
+          }
+        },
+        {
+          id: 'c-legal',
+          slot: '2027-06-10',
+          dimension: 'business',
+          title: 'Legal Matters in Business',
+          subtitle: 'Registration, contracts, compliance, and protecting what God entrusts to you.',
+          summary: 'Equips founders to avoid costly legal blind spots. Covers business registration structures, written agreements with co-founders/clients/vendors, tax compliance, and intellectual property protection.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'Stop relying on handshake deals and verbal assumptions; understand that clear written agreements protect Christian relationships.'
+            },
+            action: {
+              applicable: true,
+              weight: 2,
+              text: 'Audit your registration status, tax obligations, and client/partner agreements, and close the highest-risk legal gap immediately.'
+            },
+            spiritual: {
+              applicable: false,
+              weight: 0,
+              text: ''
+            },
+            systems: {
+              applicable: true,
+              weight: 4,
+              text: 'Build a Business Legal Hygiene Folder (registration docs, standard client contract template, compliance calendar, and advisor contact).'
+            }
+          }
+        },
+        {
+          id: 'c-leadership',
+          slot: '2027-06-17',
+          dimension: 'business',
+          title: 'Leadership & People Skills',
+          subtitle: 'Leading teams, delegation, communication, and building lasting trust.',
+          summary: 'Prepares students to grow beyond solo effort by leading people with clarity, empathy, and accountability. Covers hiring for character and competence, difficult conversations, and servant leadership.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 3,
+              text: 'Transition from "doing everything myself" to seeing leadership as multiplying clarity, accountability, and growth in others.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Practice structured delegation, clear expectation-setting, and honest, grace-filled feedback in your current team or circle.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 2,
+              text: 'Model Christ-like servant leadership: leading with humility, integrity, and courage rather than control or insecurity.'
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Document simple role scorecards, onboarding expectations, and a weekly team check-in rhythm.'
+            }
+          }
+        },
+        {
+          id: 'c-commissioning',
+          slot: '2027-06-24',
+          dimension: 'cohort',
+          title: 'Industry Cohorts Showcase & Commissioning',
+          subtitle: '7-industry accountability debrief, graduate commitments, and sending forth.',
+          summary: 'Brings the 7 industry cohorts together to present real progress made over the 5 months, lock in post-cohort accountability, and commission graduates into the marketplace as God\'s treasurers.',
+          transformations: {
+            thinking: {
+              applicable: true,
+              weight: 2,
+              text: 'Consolidate the full mental shift from entering uncertain to standing as a grounded, strategic Kingdom builder.'
+            },
+            action: {
+              applicable: true,
+              weight: 3,
+              text: 'Present your 90-day post-graduation execution plan to your industry cohort and lock in accountability partners.'
+            },
+            spiritual: {
+              applicable: true,
+              weight: 3,
+              text: 'Step out with spiritual confidence, commissioning prayer, and fresh commitment to represent Christ in the economy.'
+            },
+            systems: {
+              applicable: true,
+              weight: 3,
+              text: 'Finalize your complete MCBS Founder Portfolio (Business Plan, Financial Tracker, Brand Sheet, Legal Checklist, and Cohort Network).'
+            }
+          }
+        }
+      ];
+
+      // Application State
+      let state = {
+        courses: [],
+        filterDim: 'all',
+        filterPillar: 'all',
+        dropMode: 'swap', // 'swap' | 'stack'
+        view: 'both',     // 'both' | 'calendar' | 'graph'
+        theme: 'light',
+        selectedId: null,
+        editing: false,
+        visiblePillars: { thinking: true, action: true, spiritual: true, systems: true }
+      };
+
+      let dragCourseId = null;
+
+      function clone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed.courses) && parsed.courses.length > 0) {
+              state.courses = parsed.courses;
+              if (parsed.theme) state.theme = parsed.theme;
+              return;
+            }
+          }
+        } catch (e) {
+          console.warn('Could not load saved calendar state:', e);
+        }
+        state.courses = clone(DEFAULT_COURSES);
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            courses: state.courses,
+            theme: state.theme
+          }));
+        } catch (e) {
+          console.warn('Could not save calendar state:', e);
+        }
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.remove('show'), 2300);
+      }
+
+      function getCourseById(id) {
+        return state.courses.find(c => c.id === id);
+      }
+
+      function getSlotMeta(slotId) {
+        return THURSDAYS.find(t => t.id === slotId);
+      }
+
+      function getCoursesInSlot(slotId) {
+        return state.courses.filter(c => c.slot === slotId);
+      }
+
+      function applyTheme() {
+        document.documentElement.setAttribute('data-theme', state.theme);
+        document.getElementById('btnTheme').textContent = state.theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+      }
+
+      function applyView() {
+        const graphSec = document.getElementById('graphSection');
+        const calSec = document.getElementById('calendarSection');
+        graphSec.classList.toggle('hidden', state.view === 'calendar');
+        calSec.classList.toggle('hidden', state.view === 'graph');
+        document.querySelectorAll('[data-view]').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.view === state.view);
+        });
+      }
+
+      function matchesFilters(course) {
+        if (state.filterDim !== 'all' && course.dimension !== state.filterDim) return false;
+        if (state.filterPillar !== 'all') {
+          const p = course.transformations[state.filterPillar];
+          if (!p || !p.applicable) return false;
+        }
+        return true;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // Render Counts
+      function updateCounts() {
+        const all = state.courses.length;
+        const spirit = state.courses.filter(c => c.dimension === 'spirit').length;
+        const business = state.courses.filter(c => c.dimension === 'business').length;
+        const cohort = state.courses.filter(c => c.dimension === 'cohort').length;
+        document.getElementById('countAll').textContent = all;
+        document.getElementById('countSpirit').textContent = spirit;
+        document.getElementById('countBusiness').textContent = business;
+        document.getElementById('countCohort').textContent = cohort;
+      }
+
+      // Build Course Block Element
+      function createCourseCard(course) {
+        const card = document.createElement('div');
+        card.className = 'course-block';
+        card.draggable = true;
+        card.dataset.courseId = course.id;
+        card.dataset.dim = course.dimension;
+
+        if (!matchesFilters(course)) card.classList.add('dimmed');
+        if (state.selectedId === course.id) card.classList.add('selected');
+
+        const t = course.transformations;
+        const inTray = course.slot === 'tray';
+        const slotIdx = THURSDAYS.findIndex(th => th.id === course.slot);
+
+        card.innerHTML = `
+          <div class="cb-top">
+            <span class="dim-badge ${course.dimension}">${course.dimension === 'spirit' ? 'Spirit' : course.dimension === 'business' ? 'Business' : 'Cohort / Sync'}</span>
+            <div class="cb-controls">
+              ${!inTray ? `<button type="button" class="mini-btn" data-act="prev" title="Move 1 week earlier" ${slotIdx <= 0 ? 'disabled style="opacity:0.25"' : ''}>&larr;</button>` : ''}
+              ${!inTray ? `<button type="button" class="mini-btn" data-act="next" title="Move 1 week later" ${slotIdx >= THURSDAYS.length - 1 ? 'disabled style="opacity:0.25"' : ''}>&rarr;</button>` : ''}
+              <button type="button" class="mini-btn" data-act="${inTray ? 'place' : 'park'}" title="${inTray ? 'Place in first open Thursday' : 'Park in Holding Tray'}">${inTray ? '+' : '&times;'}</button>
+            </div>
+          </div>
+          <div class="cb-title">${escapeHtml(course.title)}</div>
+          <div class="cb-sub">${escapeHtml(course.subtitle)}</div>
+          <div class="cb-pillars">
+            <span class="p-tag thinking ${t.thinking.applicable ? 'on' : 'na'}" title="Thinking: ${t.thinking.applicable ? 'Applicable' : 'Not primary'}">Think</span>
+            <span class="p-tag action ${t.action.applicable ? 'on' : 'na'}" title="Actions & Habits: ${t.action.applicable ? 'Applicable' : 'Not primary'}">Action</span>
+            <span class="p-tag spiritual ${t.spiritual.applicable ? 'on' : 'na'}" title="Spiritual Paradigm: ${t.spiritual.applicable ? 'Applicable' : 'Not primary'}">Spirit</span>
+            <span class="p-tag systems ${t.systems.applicable ? 'on' : 'na'}" title="Systems & Structures: ${t.systems.applicable ? 'Applicable' : 'Not primary'}">Systems</span>
+          </div>
+        `;
+
+        // Click to open inspector (ignore mini button clicks)
+        card.addEventListener('click', (e) => {
+          const btn = e.target.closest('.mini-btn');
+          if (btn) {
+            e.stopPropagation();
+            handleQuickAction(course.id, btn.dataset.act);
+            return;
+          }
+          openDrawer(course.id);
+        });
+
+        // Drag events
+        card.addEventListener('dragstart', (e) => {
+          dragCourseId = course.id;
+          card.classList.add('dragging');
+          e.dataTransfer.effectAllowed = 'move';
+          e.dataTransfer.setData('text/plain', course.id);
+        });
+
+        card.addEventListener('dragend', () => {
+          dragCourseId = null;
+          card.classList.remove('dragging');
+          document.querySelectorAll('.drag-over').forEach(el => el.classList.remove('drag-over'));
+        });
+
+        return card;
+      }
+
+      function handleQuickAction(courseId, act) {
+        const course = getCourseById(courseId);
+        if (!course) return;
+
+        if (act === 'park') {
+          course.slot = 'tray';
+          saveState();
+          renderAll();
+          showToast(`Parked "${course.title}" in Holding Tray`);
+          return;
+        }
+
+        if (act === 'place') {
+          const openThu = THURSDAYS.find(th => getCoursesInSlot(th.id).length === 0) || THURSDAYS[THURSDAYS.length - 1];
+          course.slot = openThu.id;
+          saveState();
+          renderAll();
+          showToast(`Placed on ${openThu.short}`);
+          return;
+        }
+
+        const idx = THURSDAYS.findIndex(th => th.id === course.slot);
+        if (idx === -1) return;
+        const targetIdx = act === 'prev' ? idx - 1 : idx + 1;
+        if (targetIdx < 0 || targetIdx >= THURSDAYS.length) return;
+
+        moveCourseToSlot(courseId, THURSDAYS[targetIdx].id);
+      }
+
+      function moveCourseToSlot(courseId, targetSlotId) {
+        const course = getCourseById(courseId);
+        if (!course || course.slot === targetSlotId) return;
+
+        const prevSlot = course.slot;
+
+        if (targetSlotId === 'tray') {
+          course.slot = 'tray';
+          saveState();
+          renderAll();
+          showToast(`Moved "${course.title}" to Holding Tray`);
+          return;
+        }
+
+        const occupants = getCoursesInSlot(targetSlotId).filter(c => c.id !== courseId);
+
+        if (occupants.length > 0 && state.dropMode === 'swap') {
+          // Swap first occupant into source slot (or tray if source was tray)
+          occupants[0].slot = prevSlot;
+          course.slot = targetSlotId;
+          const targetMeta = getSlotMeta(targetSlotId);
+          showToast(`Swapped into ${targetMeta.short} (Week ${targetMeta.week})`);
+        } else {
+          course.slot = targetSlotId;
+          const targetMeta = getSlotMeta(targetSlotId);
+          showToast(`Moved to ${targetMeta.short} (Week ${targetMeta.week})`);
+        }
+
+        saveState();
+        renderAll();
+      }
+
+      // Attach drop target handlers
+      function wireDropZone(el, slotId) {
+        el.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          e.dataTransfer.dropEffect = 'move';
+          el.classList.add('drag-over');
+        });
+        el.addEventListener('dragleave', (e) => {
+          if (!el.contains(e.relatedTarget)) {
+            el.classList.remove('drag-over');
+          }
+        });
+        el.addEventListener('drop', (e) => {
+          e.preventDefault();
+          el.classList.remove('drag-over');
+          const id = e.dataTransfer.getData('text/plain') || dragCourseId;
+          if (id) moveCourseToSlot(id, slotId);
+        });
+      }
+
+      // Render Month-by-Month Thursday Calendar
+      function renderCalendar() {
+        const grid = document.getElementById('monthsGrid');
+        grid.innerHTML = '';
+
+        MONTHS.forEach(m => {
+          const monthThursdays = THURSDAYS.filter(t => t.monthKey === m.key);
+          const scheduledCount = monthThursdays.reduce((sum, t) => sum + getCoursesInSlot(t.id).length, 0);
+
+          const col = document.createElement('div');
+          col.className = 'month-col';
+
+          col.innerHTML = `
+            <div class="month-header">
+              <h3>${m.label}</h3>
+              <span>${scheduledCount} / ${monthThursdays.length} Thu</span>
+            </div>
+          `;
+
+          monthThursdays.forEach(thu => {
+            const slotEl = document.createElement('div');
+            const courses = getCoursesInSlot(thu.id);
+            slotEl.className = 'thursday-slot' + (courses.length ? ' has-courses' : '');
+            slotEl.dataset.slotId = thu.id;
+
+            const meta = document.createElement('div');
+            meta.className = 'slot-meta';
+            meta.innerHTML = `
+              <span class="slot-date">Thu, ${thu.short}</span>
+              <span>W${String(thu.week).padStart(2, '0')} &middot; 7:45 PM</span>
+            `;
+            slotEl.appendChild(meta);
+
+            if (courses.length === 0) {
+              const empty = document.createElement('div');
+              empty.className = 'slot-empty-hint';
+              empty.textContent = 'Open Thursday (drop a course here)';
+              slotEl.appendChild(empty);
+            } else {
+              courses.forEach(c => slotEl.appendChild(createCourseCard(c)));
+            }
+
+            wireDropZone(slotEl, thu.id);
+            col.appendChild(slotEl);
+          });
+
+          grid.appendChild(col);
+        });
+
+        // Render Holding Tray
+        const trayList = document.getElementById('trayList');
+        const trayCourses = getCoursesInSlot('tray');
+        document.getElementById('trayCount').textContent = `${trayCourses.length} parked`;
+        trayList.innerHTML = '';
+
+        if (trayCourses.length === 0) {
+          trayList.innerHTML = `<div class="tray-empty">Drag any course here to temporarily park it while reshuffling Thursdays.</div>`;
+        } else {
+          trayCourses.forEach(c => trayList.appendChild(createCourseCard(c)));
+        }
+      }
+
+      // Render Live Progressive Transformation Graph (SVG)
+      function renderGraph() {
+        const svg = document.getElementById('trackSvg');
+        const W = 1180;
+        const H = 285;
+        const padL = 54;
+        const padR = 28;
+        const padT = 36;
+        const padB = 56;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+
+        const pillars = ['thinking', 'action', 'spiritual', 'systems'];
+        const pillarColors = {
+          thinking: 'var(--p-thinking)',
+          action: 'var(--p-action)',
+          spiritual: 'var(--p-spiritual)',
+          systems: 'var(--p-systems)'
+        };
+
+        // Compute raw cumulative totals across Weeks 1..23
+        const totals = { thinking: 0, action: 0, spiritual: 0, systems: 0 };
+        const weeklyData = THURSDAYS.map((thu, idx) => {
+          const slotCourses = getCoursesInSlot(thu.id);
+          const gain = { thinking: 0, action: 0, spiritual: 0, systems: 0 };
+          slotCourses.forEach(c => {
+            pillars.forEach(p => {
+              const t = c.transformations[p];
+              if (t && t.applicable) gain[p] += Number(t.weight || 2);
+            });
+          });
+          pillars.forEach(p => { totals[p] += gain[p]; });
+          return {
+            thu,
+            idx,
+            courses: slotCourses,
+            gain,
+            cum: { ...totals }
+          };
+        });
+
+        // Normalize each pillar 0 -> 100% so all 4 journeys are cleanly comparable
+        const maxPerPillar = {};
+        pillars.forEach(p => {
+          maxPerPillar[p] = Math.max(totals[p], 1);
+        });
+
+        const xFor = (i) => padL + (i / (THURSDAYS.length - 1)) * plotW;
+        const yFor = (pct) => padT + plotH - (pct / 100) * plotH;
+
+        // Smooth cubic bezier path builder
+        function buildPath(points) {
+          if (points.length === 0) return '';
+          let d = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+          for (let i = 1; i < points.length; i++) {
+            const p0 = points[i - 1];
+            const p1 = points[i];
+            const cx = ((p0.x + p1.x) / 2).toFixed(1);
+            d += ` C ${cx} ${p0.y.toFixed(1)}, ${cx} ${p1.y.toFixed(1)}, ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
+          }
+          return d;
+        }
+
+        // Phase bands (5 phases across indices 0..22)
+        const phases = [
+          { label: 'P1: Foundation', start: 0, end: 3.5 },
+          { label: 'P2: Discovery', start: 3.5, end: 8.5 },
+          { label: 'P3: Traction', start: 8.5, end: 14.5 },
+          { label: 'P4: Revenue & Order', start: 14.5, end: 19.5 },
+          { label: 'P5: Scale', start: 19.5, end: 22 }
+        ];
+
+        let out = '';
+
+        // Subtle phase background bands
+        phases.forEach((ph, i) => {
+          const x1 = xFor(ph.start);
+          const x2 = xFor(ph.end);
+          const fill = i % 2 === 0 ? 'var(--bg)' : 'transparent';
+          out += `<rect x="${x1.toFixed(1)}" y="${padT}" width="${(x2 - x1).toFixed(1)}" height="${plotH}" fill="${fill}" opacity="0.65" />`;
+          out += `<text x="${((x1 + x2) / 2).toFixed(1)}" y="${padT - 8}" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--text-soft)">${ph.label}</text>`;
+        });
+
+        // Horizontal gridlines (0%, 25%, 50%, 75%, 100%)
+        [0, 25, 50, 75, 100].forEach(pct => {
+          const y = yFor(pct);
+          out += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="var(--border)" stroke-dasharray="${pct === 0 ? '' : '3 4'}" stroke-width="1" />`;
+          out += `<text x="${padL - 10}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" font-size="10" font-weight="600" fill="var(--text-soft)">${pct}%</text>`;
+        });
+
+        // Draw 4 progression curves
+        pillars.forEach(p => {
+          if (!state.visiblePillars[p]) return;
+          const pts = weeklyData.map((w, i) => ({
+            x: xFor(i),
+            y: yFor((w.cum[p] / maxPerPillar[p]) * 100)
+          }));
+          const pathD = buildPath(pts);
+          out += `<path d="${pathD}" fill="none" stroke="${pillarColors[p]}" stroke-width="2.6" stroke-linecap="round" opacity="0.92" />`;
+        });
+
+        // Interactive Week Columns + Nodes
+        weeklyData.forEach((w, i) => {
+          const x = xFor(i);
+          const hasCourse = w.courses.length > 0;
+          const isSelected = w.courses.some(c => c.id === state.selectedId);
+          const primaryDim = hasCourse ? w.courses[0].dimension : 'empty';
+          const dotColor = primaryDim === 'spirit'
+            ? 'var(--spirit-fg)'
+            : primaryDim === 'business'
+              ? 'var(--business-fg)'
+              : primaryDim === 'cohort'
+                ? 'var(--cohort-fg)'
+                : 'var(--border-strong)';
+
+          // Vertical guide on active/selected week
+          if (isSelected) {
+            out += `<line x1="${x.toFixed(1)}" y1="${padT}" x2="${x.toFixed(1)}" y2="${padT + plotH}" stroke="var(--gold)" stroke-width="1.5" stroke-dasharray="3 3" />`;
+          }
+
+          // Milestone points on visible curves when this week contributes
+          pillars.forEach(p => {
+            if (!state.visiblePillars[p] || w.gain[p] === 0) return;
+            const y = yFor((w.cum[p] / maxPerPillar[p]) * 100);
+            out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${isSelected ? 4.5 : 3}" fill="var(--surface)" stroke="${pillarColors[p]}" stroke-width="2" />`;
+          });
+
+          // Bottom timeline node + label
+          const axisY = padT + plotH + 18;
+          out += `<circle cx="${x.toFixed(1)}" cy="${axisY}" r="${isSelected ? 6 : hasCourse ? 4.5 : 3.5}" fill="${hasCourse ? dotColor : 'var(--surface)'}" stroke="${dotColor}" stroke-width="1.8" />`;
+          out += `<text x="${x.toFixed(1)}" y="${axisY + 18}" text-anchor="middle" font-size="9.5" font-weight="${isSelected ? '700' : '600'}" fill="${isSelected ? 'var(--gold)' : 'var(--text-muted)'}">${w.thu.short}</text>`;
+          out += `<text x="${x.toFixed(1)}" y="${axisY + 30}" text-anchor="middle" font-size="8.5" font-weight="600" fill="var(--text-soft)">W${String(w.thu.week).padStart(2, '0')}</text>`;
+
+          // Invisible hover/click hit zone
+          const colW = plotW / (THURSDAYS.length - 1);
+          out += `<rect class="graph-hit" data-week-idx="${i}" x="${(x - colW / 2).toFixed(1)}" y="${padT}" width="${colW.toFixed(1)}" height="${plotH + 46}" fill="transparent" style="cursor:pointer;" />`;
+        });
+
+        svg.innerHTML = out;
+
+        // Wire tooltip & click interactions
+        const tooltip = document.getElementById('graphTooltip');
+        svg.querySelectorAll('.graph-hit').forEach(hit => {
+          const idx = Number(hit.dataset.weekIdx);
+          const w = weeklyData[idx];
+
+          hit.addEventListener('mouseenter', (e) => {
+            const titles = w.courses.length
+              ? w.courses.map(c => escapeHtml(c.title)).join(' + ')
+              : 'Open Flex / Catch-Up Thursday';
+
+            const pct = (p) => Math.round((w.cum[p] / maxPerPillar[p]) * 100);
+
+            tooltip.innerHTML = `
+              <div class="tt-date">Week ${w.thu.week} &middot; Thu, ${w.thu.short}, 2027</div>
+              <div class="tt-title">${titles}</div>
+              <div class="tt-bars">
+                <span><span class="dot" style="background:var(--p-thinking)"></span> Thinking: <strong>${pct('thinking')}%</strong>${w.gain.thinking ? ' (+)' : ''}</span>
+                <span><span class="dot" style="background:var(--p-action)"></span> Actions: <strong>${pct('action')}%</strong>${w.gain.action ? ' (+)' : ''}</span>
+                <span><span class="dot" style="background:var(--p-spiritual)"></span> Spiritual: <strong>${pct('spiritual')}%</strong>${w.gain.spiritual ? ' (+)' : ''}</span>
+                <span><span class="dot" style="background:var(--p-systems)"></span> Systems: <strong>${pct('systems')}%</strong>${w.gain.systems ? ' (+)' : ''}</span>
+              </div>
+            `;
+            tooltip.classList.add('visible');
+            positionTooltip(e);
+          });
+
+          hit.addEventListener('mousemove', positionTooltip);
+          hit.addEventListener('mouseleave', () => tooltip.classList.remove('visible'));
+
+          hit.addEventListener('click', () => {
+            const slotEl = document.querySelector(`.thursday-slot[data-slot-id="${w.thu.id}"]`);
+            if (slotEl) {
+              slotEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              slotEl.classList.add('highlight-pulse');
+              setTimeout(() => slotEl.classList.remove('highlight-pulse'), 1400);
+            }
+            if (w.courses.length > 0) {
+              openDrawer(w.courses[0].id);
+            }
+          });
+        });
+      }
+
+      function positionTooltip(e) {
+        const tooltip = document.getElementById('graphTooltip');
+        const margin = 14;
+        const rect = tooltip.getBoundingClientRect();
+        let left = e.clientX + margin;
+        let top = e.clientY - rect.height - 10;
+        if (left + rect.width > window.innerWidth - 12) left = e.clientX - rect.width - margin;
+        if (top < 12) top = e.clientY + margin;
+        tooltip.style.left = `${left}px`;
+        tooltip.style.top = `${top}px`;
+      }
+
+      // Slide-Over Course Inspector & Editor
+      function openDrawer(courseId, startInEditMode = false) {
+        const course = getCourseById(courseId);
+        if (!course) return;
+        state.selectedId = courseId;
+        state.editing = startInEditMode;
+        renderCalendar();
+        renderGraph();
+        renderDrawer();
+
+        document.getElementById('drawerBackdrop').classList.add('open');
+        const drawer = document.getElementById('courseDrawer');
+        drawer.classList.add('open');
+        drawer.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeDrawer() {
+        state.selectedId = null;
+        state.editing = false;
+        document.getElementById('drawerBackdrop').classList.remove('open');
+        const drawer = document.getElementById('courseDrawer');
+        drawer.classList.remove('open');
+        drawer.setAttribute('aria-hidden', 'true');
+        renderCalendar();
+        renderGraph();
+      }
+
+      function renderDrawer() {
+        const course = getCourseById(state.selectedId);
+        if (!course) return;
+
+        const slotMeta = getSlotMeta(course.slot);
+        document.getElementById('drawerTitle').textContent = course.title;
+        document.getElementById('drawerBadges').innerHTML = `
+          <span class="dim-badge ${course.dimension}">${DIM_LABELS[course.dimension]}</span>
+          <span class="tc-badge">${slotMeta ? `Week ${slotMeta.week} &middot; Thu, ${slotMeta.short}, 2027` : 'Parked in Holding Tray'}</span>
+        `;
+
+        document.getElementById('btnEditToggle').classList.toggle('hidden', state.editing);
+        document.getElementById('btnSaveCourse').classList.toggle('hidden', !state.editing);
+        document.getElementById('btnCancelEdit').classList.toggle('hidden', !state.editing);
+
+        const body = document.getElementById('drawerBody');
+
+        const slotOptions = [
+          `<option value="tray" ${course.slot === 'tray' ? 'selected' : ''}>Holding Tray (Unscheduled)</option>`,
+          ...THURSDAYS.map(th => {
+            const occ = getCoursesInSlot(th.id).filter(c => c.id !== course.id);
+            const occTag = th.id === course.slot
+              ? (occ.length ? ` [Current + ${occ.length}]` : ' [Current]')
+              : (occ.length ? ` [Occupied: ${occ[0].title.slice(0, 22)}...]` : ' [Open]');
+            return `<option value="${th.id}" ${course.slot === th.id ? 'selected' : ''}>W${String(th.week).padStart(2, '0')} &middot; Thu, ${th.short}${occTag}</option>`;
+          })
+        ].join('');
+
+        const pillarDefs = [
+          { key: 'thinking',  label: '1. Thinking Transformation',           sub: 'Mental model shift',               color: 'var(--p-thinking)' },
+          { key: 'action',    label: '2. Actions & Habits Transformation',   sub: 'Weekly practice & behavior',       color: 'var(--p-action)' },
+          { key: 'spiritual', label: '3. Spiritual Transformation',          sub: 'Spirit man & paradigm (if applicable)', color: 'var(--p-spiritual)' },
+          { key: 'systems',   label: '4. Systems & Structures',              sub: 'Tangible business bones (if applicable)', color: 'var(--p-systems)' }
+        ];
+
+        if (!state.editing) {
+          body.innerHTML = `
+            <div class="drawer-meta-row">
+              <div>
+                <label class="field-label" for="quickSlotSelect">Scheduled Thursday</label>
+                <select id="quickSlotSelect" class="select-input">${slotOptions}</select>
+              </div>
+              <div>
+                <span class="field-label">Dimension</span>
+                <div style="padding:7px 2px;font-size:13px;font-weight:700;color:var(--navy);">${DIM_LABELS[course.dimension]}</div>
+              </div>
+            </div>
+
+            <div class="summary-box">
+              <strong style="color:var(--navy);display:block;margin-bottom:3px;">Course Focus</strong>
+              ${escapeHtml(course.summary)}
+            </div>
+
+            ${pillarDefs.map(p => {
+              const data = course.transformations[p.key];
+              const isApp = data && data.applicable;
+              return `
+                <div class="transform-card ${p.key} ${isApp ? '' : 'na-card'}">
+                  <div class="tc-head">
+                    <div class="tc-title">
+                      <span class="dot" style="background:${p.color}"></span>
+                      ${p.label}
+                    </div>
+                    <span class="tc-badge">${isApp ? `Impact ${data.weight || 2}/4` : 'Not primary'}</span>
+                  </div>
+                  <p class="tc-text">${isApp ? escapeHtml(data.text) : 'Not a primary focus for this module. Click Edit Course to add one if needed.'}</p>
+                </div>
+              `;
+            }).join('')}
+          `;
+
+          document.getElementById('quickSlotSelect').addEventListener('change', (e) => {
+            moveCourseToSlot(course.id, e.target.value);
+            renderDrawer();
+          });
+        } else {
+          body.innerHTML = `
+            <div>
+              <label class="field-label" for="edTitle">Course Title</label>
+              <input id="edTitle" class="text-input" value="${escapeHtml(course.title)}" />
+            </div>
+
+            <div>
+              <label class="field-label" for="edSubtitle">Short Card Subtitle</label>
+              <input id="edSubtitle" class="text-input" value="${escapeHtml(course.subtitle)}" />
+            </div>
+
+            <div class="drawer-meta-row">
+              <div>
+                <label class="field-label" for="edSlot">Scheduled Thursday</label>
+                <select id="edSlot" class="select-input">${slotOptions}</select>
+              </div>
+              <div>
+                <label class="field-label" for="edDim">Dimension</label>
+                <select id="edDim" class="select-input">
+                  <option value="spirit" ${course.dimension === 'spirit' ? 'selected' : ''}>Spirit Dimension</option>
+                  <option value="business" ${course.dimension === 'business' ? 'selected' : ''}>Business Dimension</option>
+                  <option value="cohort" ${course.dimension === 'cohort' ? 'selected' : ''}>Synthesis &amp; Cohorts</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="edSummary">Course Focus / Notes</label>
+              <textarea id="edSummary" class="textarea-input">${escapeHtml(course.summary)}</textarea>
+            </div>
+
+            ${pillarDefs.map(p => {
+              const data = course.transformations[p.key] || { applicable: false, weight: 2, text: '' };
+              return `
+                <div class="transform-card ${p.key}">
+                  <div class="tc-head">
+                    <div class="tc-title">
+                      <span class="dot" style="background:${p.color}"></span>
+                      ${p.label}
+                    </div>
+                    <label style="font-size:11.5px;font-weight:600;display:flex;align-items:center;gap:5px;cursor:pointer;">
+                      <input type="checkbox" id="edApp_${p.key}" ${data.applicable ? 'checked' : ''} />
+                      Applicable
+                    </label>
+                  </div>
+                  <div style="margin-bottom:6px;display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-muted);">
+                    <span>Graph weight (1-4):</span>
+                    <input type="number" min="1" max="4" id="edWeight_${p.key}" value="${data.weight || 2}" class="text-input" style="width:64px;padding:4px 7px;" />
+                  </div>
+                  <textarea id="edText_${p.key}" class="textarea-input" placeholder="Clarify the student transformation here...">${escapeHtml(data.text)}</textarea>
+                </div>
+              `;
+            }).join('')}
+          `;
+        }
+      }
+
+      function saveDrawerEdits() {
+        const course = getCourseById(state.selectedId);
+        if (!course) return;
+
+        const newTitle = document.getElementById('edTitle').value.trim();
+        if (!newTitle) {
+          showToast('Please enter a course title.');
+          return;
+        }
+
+        course.title = newTitle;
+        course.subtitle = document.getElementById('edSubtitle').value.trim();
+        course.dimension = document.getElementById('edDim').value;
+        course.summary = document.getElementById('edSummary').value.trim();
+
+        const targetSlot = document.getElementById('edSlot').value;
+        if (targetSlot !== course.slot) {
+          moveCourseToSlot(course.id, targetSlot);
+        }
+
+        ['thinking', 'action', 'spiritual', 'systems'].forEach(key => {
+          const app = document.getElementById(`edApp_${key}`).checked;
+          const weight = Math.max(1, Math.min(4, Number(document.getElementById(`edWeight_${key}`).value) || 2));
+          const text = document.getElementById(`edText_${key}`).value.trim();
+          course.transformations[key] = {
+            applicable: app,
+            weight: app ? weight : 0,
+            text
+          };
+        });
+
+        state.editing = false;
+        saveState();
+        renderAll();
+        renderDrawer();
+        showToast('Saved course updates');
+      }
+
+      function addNewCourse() {
+        const openThu = THURSDAYS.find(th => getCoursesInSlot(th.id).length === 0);
+        const newCourse = {
+          id: 'c-' + Date.now(),
+          slot: openThu ? openThu.id : 'tray',
+          dimension: 'business',
+          title: 'New MCBS Session',
+          subtitle: 'Click Edit to define topic and student transformations.',
+          summary: 'Add session scope, key scriptures, and practical assignment.',
+          transformations: {
+            thinking:  { applicable: true,  weight: 2, text: 'Describe the mindset shift students should experience.' },
+            action:    { applicable: true,  weight: 2, text: 'Describe the concrete weekly action or habit.' },
+            spiritual: { applicable: false, weight: 0, text: '' },
+            systems:   { applicable: true,  weight: 2, text: 'Describe the system, template, or structure built.' }
+          }
+        };
+        state.courses.push(newCourse);
+        saveState();
+        renderAll();
+        openDrawer(newCourse.id, true);
+        showToast(openThu ? `Added to ${openThu.short}` : 'Added to Holding Tray');
+      }
+
+      function renderAll() {
+        updateCounts();
+        renderCalendar();
+        renderGraph();
+      }
+
+      // Wire Global Controls
+      function initControls() {
+        // View switcher
+        document.querySelectorAll('[data-view]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.view = btn.dataset.view;
+            applyView();
+          });
+        });
+
+        // Theme toggle
+        document.getElementById('btnTheme').addEventListener('click', () => {
+          state.theme = state.theme === 'dark' ? 'light' : 'dark';
+          applyTheme();
+          saveState();
+        });
+
+        // Journey brief collapse
+        document.getElementById('journeyToggle').addEventListener('click', () => {
+          const strip = document.getElementById('journeyStrip');
+          const collapsed = strip.classList.toggle('collapsed');
+          document.getElementById('journeyToggleLabel').textContent = collapsed ? 'Show Brief' : 'Hide Brief';
+        });
+
+        // Dimension filters
+        document.querySelectorAll('[data-filter-dim]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.filterDim = btn.dataset.filterDim;
+            document.querySelectorAll('[data-filter-dim]').forEach(b => b.classList.toggle('active', b === btn));
+            renderCalendar();
+          });
+        });
+
+        // Pillar filters
+        document.querySelectorAll('[data-filter-pillar]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.filterPillar = btn.dataset.filterPillar;
+            document.querySelectorAll('[data-filter-pillar]').forEach(b => b.classList.toggle('active', b === btn));
+            renderCalendar();
+          });
+        });
+
+        // Drop mode toggle (Swap vs Stack)
+        document.querySelectorAll('[data-drop-mode]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.dropMode = btn.dataset.dropMode;
+            document.querySelectorAll('[data-drop-mode]').forEach(b => b.classList.toggle('active', b === btn));
+            showToast(`Drop mode: ${state.dropMode === 'swap' ? 'Swap blocks' : 'Stack on same Thursday'}`);
+          });
+        });
+
+        // Graph legend toggles
+        document.querySelectorAll('#graphLegend [data-pillar]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const p = btn.dataset.pillar;
+            state.visiblePillars[p] = !state.visiblePillars[p];
+            btn.classList.toggle('off', !state.visiblePillars[p]);
+            renderGraph();
+          });
+        });
+
+        // Holding tray drop zone
+        wireDropZone(document.getElementById('holdingTray'), 'tray');
+
+        // Add / Export / Import / Reset
+        document.getElementById('btnAddCourse').addEventListener('click', addNewCourse);
+
+        document.getElementById('btnExport').addEventListener('click', () => {
+          const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), courses: state.courses }, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'mcbs-level1-curriculum-2027.json';
+          a.click();
+          URL.revokeObjectURL(url);
+          showToast('Exported curriculum JSON');
+        });
+
+        document.getElementById('btnImport').addEventListener('click', () => {
+          document.getElementById('importInput').click();
+        });
+
+        document.getElementById('importInput').addEventListener('change', (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(reader.result);
+              const list = Array.isArray(parsed) ? parsed : parsed.courses;
+              if (!Array.isArray(list)) throw new Error('Invalid JSON structure');
+              state.courses = list;
+              saveState();
+              closeDrawer();
+              renderAll();
+              showToast(`Imported ${list.length} courses`);
+            } catch (err) {
+              showToast('Could not read JSON file');
+            }
+          };
+          reader.readAsText(file);
+          e.target.value = '';
+        });
+
+        document.getElementById('btnReset').addEventListener('click', () => {
+          if (!confirm('Reset all Thursday placements and edits back to the default 2027 MCBS curriculum?')) return;
+          state.courses = clone(DEFAULT_COURSES);
+          saveState();
+          closeDrawer();
+          renderAll();
+          showToast('Restored default curriculum');
+        });
+
+        // Drawer buttons
+        document.getElementById('btnCloseDrawer').addEventListener('click', closeDrawer);
+        document.getElementById('drawerBackdrop').addEventListener('click', closeDrawer);
+        document.getElementById('btnEditToggle').addEventListener('click', () => {
+          state.editing = true;
+          renderDrawer();
+        });
+        document.getElementById('btnCancelEdit').addEventListener('click', () => {
+          state.editing = false;
+          renderDrawer();
+        });
+        document.getElementById('btnSaveCourse').addEventListener('click', saveDrawerEdits);
+        document.getElementById('btnDeleteCourse').addEventListener('click', () => {
+          const course = getCourseById(state.selectedId);
+          if (!course) return;
+          if (!confirm(`Delete "${course.title}" from the curriculum?`)) return;
+          state.courses = state.courses.filter(c => c.id !== course.id);
+          saveState();
+          closeDrawer();
+          renderAll();
+          showToast('Course deleted');
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && state.selectedId) closeDrawer();
+        });
+      }
+
+      loadState();
+      applyTheme();
+      applyView();
+      initControls();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
